@@ -1,5 +1,6 @@
 this is reference from https://www.math.hmc.edu/funfacts/ffiles/20010.5.shtml
-`#include <stdio.h>
+`
+#include <stdio.h>
 #include <stdlib.h>
 #include "BigInt.h"
 
@@ -58,4 +59,5 @@ void get_pi(int digit){
 int main(int argc, char *argv[]) {
 	get_pi(100);
 	return 0;
-}`
+}
+`
