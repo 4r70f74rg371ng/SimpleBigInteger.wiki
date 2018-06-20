@@ -1,3 +1,4 @@
+reference from here:　https://www.math.hmc.edu/funfacts/ffiles/20010.5.shtml
 {{{
 #include <stdio.h>
 #include <stdlib.h>
